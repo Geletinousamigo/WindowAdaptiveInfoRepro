@@ -23,17 +23,16 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".WindowAdaptiveNormalActivity"
+            android:name=".normal.WindowAdaptiveNormalActivity"
             android:exported="true"
             android:label="@string/title_activity_window_adaptive_normal"
             android:theme="@style/Theme.WindowAdaptiveInfoRepro" />
         <activity
-            android:name=".WindowAdaptiveIssueActivity"
-            android:configChanges="orientation"
+            android:name=".issue.WindowAdaptiveIssueActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
             android:exported="true"
             android:label="@string/title_activity_window_adaptive_issue"
             android:theme="@style/Theme.WindowAdaptiveInfoRepro" />
-
     </application>
 
 </manifest>

@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">WindowAdaptiveInfoRepro</string>
-    <string name="title_activity_window_adaptive_normal">WindowAdaptiveNormalActivity</string>
-    <string name="title_activity_window_adaptive_issue">WindowAdaptiveNormalActivity</string>
+    <string name="title_activity_window_adaptive_normal">Normal Activity (No configChanges)</string>
+    <string name="title_activity_window_adaptive_issue">Issue Activity (With configChanges)</string>
 </resources>
